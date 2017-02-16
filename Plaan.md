@@ -19,11 +19,27 @@ Igaüks on Full Stack arendaja ning võrdse sõnaõigusega ning arendab projekti
 * Tehnoloogiate õppimine
 
 ### Etapp 2 (2n) ___12.03___
-* Audentimise alustamine (
-
+* Database setup
+* Audentimine (tavaline + facebook + goolge)
+* Kontaktivorm
+* Avalehe statistika näitamine (baasi andmete esitamine)
 
 ### Etapp 3 (2n) ___26.03___
+* Testide üleslaadimine
+* Üldine kasutaja ja admini funktsionaalsus
+* Parsimine
+* Jooksvalt testide kirjutamine?
+
 ### Etapp 4 (2n) ___09.04___
-### Etapp 5 (2n) ___23.04___	 
-### Etapp 6 (2n) ___07.05___	 
+* Crawlimine
+* Leheosade hilisem laadimine
+
+### Etapp 5 (2n) ___23.04___
+* Jõudlustestid
+* Mitmekeelne kasutajaliides
+
+### Etapp 6 (2n) ___07.05___ 
+* Bugi parandused
+* Kohustuslike punktide lisamine
 ### Etapp 7 (2n) ___21.05___
+* Bugi parandused
