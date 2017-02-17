@@ -33,6 +33,9 @@ Igal etapil tuleb hindamiseks esitada tiimi poolt valitud alamhulk alltoodud ül
  * ~~[Projektiplaan](https://courses.cs.ut.ee/2017/vl/spring/Main/Projektiplaan) **(tähtajaline, 1. etapp)**~~
 
 ### Funktsionaalsus (kokku 5p)
+ * Funktsionaalsusest realiseeritud järgmine 20% (punktid ei kahane ajas)
+
+***
 
 > Võtete tähtaeg on 4. etapp (va. kus on märgitud teisiti). Võtte eest saadavad punktid arvutatakse valemiga
 > võtte punktid * (1 + 0,2 * (tähtaja etapp - esitamise etapp)).
