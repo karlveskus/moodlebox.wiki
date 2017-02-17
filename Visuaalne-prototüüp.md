@@ -1,0 +1,1 @@
+![Avaleht](http://i.imgur.com/50ZuGtW.png)
