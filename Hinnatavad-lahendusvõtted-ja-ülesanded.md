@@ -22,7 +22,7 @@ Igal etapil tuleb hindamiseks esitada tiimi poolt valitud alamhulk alltoodud ül
  * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)
  * Mitmekeelne kasutajaliides
  * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
- * [Prototüüp](https://courses.cs.ut.ee/2017/vl/spring/Main/Protot%C3%BC%C3%BCp) **(tähtajaline, 1. etapp)**
+ * ~~[Prototüüp](https://courses.cs.ut.ee/2017/vl/spring/Main/Protot%C3%BC%C3%BCp) **(tähtajaline, 1. etapp)**~~
 
 * **Keerukamad võtted (6p/võte)**
  * [Autentimine (ID-kaart)](https://courses.cs.ut.ee/2017/vl/spring/Main/Autentimine)
