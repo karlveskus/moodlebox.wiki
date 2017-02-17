@@ -10,7 +10,7 @@ Igal etapil tuleb hindamiseks esitada tiimi poolt valitud alamhulk alltoodud ül
  * [AJAX viited (bookmarks)](https://courses.cs.ut.ee/2017/vl/spring/Main/AJAX)
  * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
  * [CDN failide test](https://courses.cs.ut.ee/2017/vl/spring/Main/CDN): kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
- * [Rakenduse koodirepositooriumi üles seadmine](https://courses.cs.ut.ee/2017/vl/spring/Main/Koodirepositoorium) (tähtajaline, 1. etapp)
+ * [Rakenduse koodirepositooriumi üles seadmine](https://courses.cs.ut.ee/2017/vl/spring/Main/Koodirepositoorium) **(tähtajaline, 1. etapp)**
 * **Keskmise keerukusega võtted (3p/võte)**
  * [Andmete surumine (st. data push)](https://courses.cs.ut.ee/2017/vl/spring/Main/AndmeteSurumine)
  * [Pangalingi kasutamine](https://courses.cs.ut.ee/2017/vl/spring/Main/PangalingiKasutamine)
@@ -21,4 +21,11 @@ Igal etapil tuleb hindamiseks esitada tiimi poolt valitud alamhulk alltoodud ül
  * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)
  * Mitmekeelne kasutajaliides
  * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
- * [Prototüüp](https://courses.cs.ut.ee/2017/vl/spring/Main/Protot%C3%BC%C3%BCp) (tähtajaline, 1. etapp)
+ * [Prototüüp](https://courses.cs.ut.ee/2017/vl/spring/Main/Protot%C3%BC%C3%BCp) **(tähtajaline, 1. etapp)**
+* Keerukamad võtted (6p/võte)
+ * [Autentimine (ID-kaart)](https://courses.cs.ut.ee/2017/vl/spring/Main/Autentimine)
+ * [Päringute arvu ja mahu piiramine ](https://courses.cs.ut.ee/2017/vl/spring/Main/Optimeerimine) (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) **(tähtajaline, 6. etapp)**
+ * [Automaattestid](https://courses.cs.ut.ee/2017/vl/spring/Main/Testid) **(tähtajaline, 6. etapp)**
+ * [Jõudlustestid](https://courses.cs.ut.ee/2017/vl/spring/Main/Testid) **(tähtajaline, 6. etapp)**
+ * [Rakenduse ülesseadmine testkeskkonda](https://courses.cs.ut.ee/2017/vl/spring/Main/Testkeskkond) **(tähtajaline, 2. etapp)**
+ * [Projektiplaan](https://courses.cs.ut.ee/2017/vl/spring/Main/Projektiplaan) **(tähtajaline, 1. etapp)**
