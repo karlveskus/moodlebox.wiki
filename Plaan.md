@@ -1,6 +1,6 @@
 # Tehnoloogiad:
 * HTML
-* CSS, LESS/SASSa
+* CSS, SASS
 * Bootstrap
 * Javascript
 * AngularJS
@@ -9,7 +9,7 @@
 * MongoDB
 
 # Rollide jaotus
-Igaüks on Full Stack arendaja ning võrdse sõnaõigusega ning arendab projekti vastavalt oma huvidele ja võimalustele. 
+Igaüks on Full Stack arendaja ning võrdse sõnaõigusega ning arendab projekti vastavalt ühiselt kokkulepitud arendusplaanile.
 
 # Plaan:
 ### Etapp 1 (3n) ___26.02___
