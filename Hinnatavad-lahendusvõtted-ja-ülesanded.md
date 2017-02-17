@@ -2,7 +2,7 @@
 
 ### Tehnilised võtted (norm 76 punkti)
 * **Lihtsad võtted (1p/võte)**
- * [Andmete salvestamine andmebaasi](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
+ * [#aaaaaa][Andmete salvestamine andmebaasi](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
  * [Andmebaasi andmete esitamine (sh. JOIN lause)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
  * [Agregeeritud andmete esitamine](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
  * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust)
