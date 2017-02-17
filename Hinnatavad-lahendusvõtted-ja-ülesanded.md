@@ -10,7 +10,7 @@ Igal etapil tuleb hindamiseks esitada tiimi poolt valitud alamhulk alltoodud ül
  * [AJAX viited (bookmarks)](https://courses.cs.ut.ee/2017/vl/spring/Main/AJAX)
  * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
  * [CDN failide test](https://courses.cs.ut.ee/2017/vl/spring/Main/CDN): kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
- * [Rakenduse koodirepositooriumi üles seadmine](https://courses.cs.ut.ee/2017/vl/spring/Main/Koodirepositoorium) **(tähtajaline, 1. etapp)**
+ * ~~[Rakenduse koodirepositooriumi üles seadmine](https://courses.cs.ut.ee/2017/vl/spring/Main/Koodirepositoorium) **(tähtajaline, 1. etapp)** ~~
 
 * **Keskmise keerukusega võtted (3p/võte)**
  * [Andmete surumine (st. data push)](https://courses.cs.ut.ee/2017/vl/spring/Main/AndmeteSurumine)
