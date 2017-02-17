@@ -1,5 +1,5 @@
 ### Igal etapil tuleb hindamiseks esitada tiimi poolt valitud alamhulk alltoodud ülesannete lahendusi või kasutatud võtteid:
-
+font.getData().markupEnabled
 ### Tehnilised võtted (norm 76 punkti)
 * **Lihtsad võtted (1p/võte)**
  * [#aaaaaa][Andmete salvestamine andmebaasi](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
