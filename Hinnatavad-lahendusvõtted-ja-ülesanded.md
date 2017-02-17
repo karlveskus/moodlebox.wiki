@@ -30,4 +30,4 @@ Igal etapil tuleb hindamiseks esitada tiimi poolt valitud alamhulk alltoodud ül
  * [Automaattestid](https://courses.cs.ut.ee/2017/vl/spring/Main/Testid) **(tähtajaline, 6. etapp)**
  * [Jõudlustestid](https://courses.cs.ut.ee/2017/vl/spring/Main/Testid) **(tähtajaline, 6. etapp)**
  * [Rakenduse ülesseadmine testkeskkonda](https://courses.cs.ut.ee/2017/vl/spring/Main/Testkeskkond) **(tähtajaline, 2. etapp)**
- * [Projektiplaan](https://courses.cs.ut.ee/2017/vl/spring/Main/Projektiplaan) **(tähtajaline, 1. etapp)**
+ # ✓ * [Projektiplaan](https://courses.cs.ut.ee/2017/vl/spring/Main/Projektiplaan) **(tähtajaline, 1. etapp)**
