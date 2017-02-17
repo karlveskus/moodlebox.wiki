@@ -2,4 +2,4 @@
 
 * Tehnilised võtted (norm 76 punkti)
  * Lihtsad võtted (1p/võte)
-  1. ddd
+  1. dsdd
