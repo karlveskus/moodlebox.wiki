@@ -31,3 +31,8 @@ Igal etapil tuleb hindamiseks esitada tiimi poolt valitud alamhulk alltoodud ül
  * [Jõudlustestid](https://courses.cs.ut.ee/2017/vl/spring/Main/Testid) **(tähtajaline, 6. etapp)**
  * ~~[Rakenduse ülesseadmine testkeskkonda](https://courses.cs.ut.ee/2017/vl/spring/Main/Testkeskkond) **(tähtajaline, 2. etapp)**~~
  * ~~[Projektiplaan](https://courses.cs.ut.ee/2017/vl/spring/Main/Projektiplaan) **(tähtajaline, 1. etapp)**~~
+
+### Funktsionaalsus (kokku 5p)
+
+> Võtete tähtaeg on 4. etapp (va. kus on märgitud teisiti). Võtte eest saadavad punktid arvutatakse valemiga
+> võtte punktid * (1 + 0,2 * (tähtaja etapp - esitamise etapp)).
