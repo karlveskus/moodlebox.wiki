@@ -12,3 +12,13 @@ Igal etapil tuleb hindamiseks esitada tiimi poolt valitud alamhulk alltoodud ül
  * [CDN failide test](https://courses.cs.ut.ee/2017/vl/spring/Main/CDN): kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
  * [Rakenduse koodirepositooriumi üles seadmine](https://courses.cs.ut.ee/2017/vl/spring/Main/Koodirepositoorium) (tähtajaline, 1. etapp)
 * **Keskmise keerukusega võtted (3p/võte)**
+ * [Andmete surumine (st. data push)](https://courses.cs.ut.ee/2017/vl/spring/Main/AndmeteSurumine)
+ * [Pangalingi kasutamine](https://courses.cs.ut.ee/2017/vl/spring/Main/PangalingiKasutamine)
+ * [Autentimine](https://courses.cs.ut.ee/2017/vl/spring/Main/Autentimine)
+ * [AJAX kasutamine](https://courses.cs.ut.ee/2017/vl/spring/Main/AJAX)
+ * [Veebilehel sisu esitamine kaardil](https://courses.cs.ut.ee/2017/vl/spring/Main/VeebilehelSisuEsitamineKaardil)
+ * [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust](https://courses.cs.ut.ee/2017/vl/spring/Main/Offline)
+ * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)
+ * Mitmekeelne kasutajaliides
+ * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+ * [Prototüüp](https://courses.cs.ut.ee/2017/vl/spring/Main/Protot%C3%BC%C3%BCp) (tähtajaline, 1. etapp)
