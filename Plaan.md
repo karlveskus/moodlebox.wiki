@@ -13,10 +13,10 @@ Igaüks on Full Stack arendaja ning võrdse sõnaõigusega ning arendab projekti
 
 # Plaan:
 ### Etapp 1 (3n) ___26.02___
-~~* Plaan~~
-~~* Prototüüp~~~
+* ~~Plaan~~
+* ~~Prototüüp~~~
 * Esialgne front-end
-~~* Testkeskkonna ülesseadmine (ka projekti struktuur)~~
+* ~~Testkeskkonna ülesseadmine (ka projekti struktuur)~~
 * Tehnoloogiate õppimine
 
 ### Etapp 2 (2n) ___12.03___
