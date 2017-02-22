@@ -3,19 +3,20 @@
 * CSS, SASS
 * Bootstrap
 * Javascript
-* AngularJS
+* AngularJS 2 
 * Node.js
 * Express.js
-* MongoDB
+* MongoDB ja MongoDB Atlas
 
 # Rollide jaotus
 Igaüks on Full Stack arendaja ning võrdse sõnaõigusega ning arendab projekti vastavalt ühiselt kokkulepitud arendusplaanile.
 
 # Plaan:
 ### Etapp 1 (3n) ___26.02___
-* Plaan
-* Front-end prototüüp
-* Testkeskkonna ülesseadmine (ka projekti struktuur)
+~~* Plaan~~
+~~* Prototüüp~~~
+* Esialgne front-end
+~~* Testkeskkonna ülesseadmine (ka projekti struktuur)~~
 * Tehnoloogiate õppimine
 
 ### Etapp 2 (2n) ___12.03___
