@@ -44,3 +44,5 @@ Igaüks on Full Stack arendaja ning võrdse sõnaõigusega ning arendab projekti
 * Kohustuslike punktide lisamine
 ### Etapp 7 (2n) ___21.05___
 * Bugi parandused
+
+![](http://i.imgur.com/XrgKHwl.png)
