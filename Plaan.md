@@ -22,7 +22,7 @@ Igaüks on Full Stack arendaja ning võrdse sõnaõigusega ning arendab projekti
 ### Etapp 2 (2n) ___12.03___
 * Database setup
 * Audentimine (tavaline + facebook + goolge)
-* Kontaktivorm
+* Kontaktivorm, footer
 * Avalehe statistika näitamine (baasi andmete esitamine)
 
 ### Etapp 3 (2n) ___26.03___
