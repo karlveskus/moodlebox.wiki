@@ -7,7 +7,7 @@ parool: 12345
 Tegelikult on see algusest peale juba olemas olnud. Tervet front-endi jooksutab sisuliselt javascript.
 
 ## Interaktiivne abiinfo:
-Registreerimiskasti valesti info sisestamisel tulevad input väljade kõrvale hüüumärgid. Neile ghiirega peale minnes, näeb abistavaid tekste.
+Registreerimiskasti valesti info sisestamisel tulevad input väljade kõrvale hüüumärgid. Neile hiirega peale minnes, näeb abistavaid tekste.
 
 ## Log-in järel näidatakse soovitud lehte
 ## Audentinutele sisu
