@@ -1,7 +1,7 @@
 ## 1. Andmebaasi andmete esitamine:
 Admin õigustega sisselogides näeb admin paneelis hetkel registreerunud kasutajate listi: <br>
 **Admin kontosse sisselogimise andmed:** <br>
-email: admin@admin.com
+email: admin@admin.com <br>
 parool: 12345
 
 ## 2. Javascriptiga lehe muutmine:
