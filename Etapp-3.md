@@ -1,5 +1,6 @@
 ## 1. Andmebaasi andmete esitamine:
 Admin õigustega sisselogides näeb admin paneelis hetkel registreerunud kasutajate listi:
+**Admin kontosse sisselogimise andmed:**
 email: admin@admin.com
 parool: 12345
 
