@@ -5,7 +5,7 @@ email: admin@admin.com <br>
 parool: 12345
 
 ## 2. Javascriptiga lehe muutmine:
-Tegelikult on see algusest peale juba olemas olnud. Tervet front-endi jooksutab sisuliselt javascript.
+Tegelikult on see algusest peale juba olemas olnud. Tervet front-endi jooksutab sisuliselt javascript. Ehk võiks esitamise kuupäevaks näiteks eelmise etapi märkida? :)
 
 ## 3. Interaktiivne abiinfo:
 Registreerimiskasti valesti info sisestamisel tulevad input väljade kõrvale hüüumärgid. Neile hiirega peale minnes, näeb abistavaid tekste.
