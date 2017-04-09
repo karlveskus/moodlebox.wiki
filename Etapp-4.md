@@ -7,7 +7,7 @@ https://moodlebox.us/votted - data push all olev kasutajate arv on kasutatud cou
 https://moodlebox.us/votted
 
 ## 4. Autentimine (Google)
-https://moodlebox/votted
+https://moodlebox.us/votted
 
 ## 5. Võrguühenduseta kasutatav
 Admin paneelis registreerunud kasutajad salvestatakse local storage'isse;
