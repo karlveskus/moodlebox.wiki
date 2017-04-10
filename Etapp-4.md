@@ -4,6 +4,7 @@ https://moodlebox.us/votted - data push all olev kasutajate arv on kasutatud cou
 ## 2. Login järel näidatakse soovitud lehte
 
 ## 3. Data push
+Näitab hetkel registreerunud kasutajate arvu
 https://moodlebox.us/votted
 
 ## 4. Autentimine (Google)
