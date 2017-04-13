@@ -13,8 +13,8 @@ https://moodlebox.us/votted
 ## 5. Võrguühenduseta kasutatav
 Admin paneelis registreerunud kasutajad salvestatakse local storage'isse;
 Admin kasutaja: <br>
-Email: admin@admin.com <br>
-Parool: 12345
+Email: a <br>
+Parool: a
 
 ## 6. Mitmekeelne kasutajaliides
 Üleval on nupud: EST | ENG
