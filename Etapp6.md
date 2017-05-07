@@ -17,4 +17,4 @@ Esimese etapina muutsime angular cli seadeid, nii et, minimiseeritaks ka javascr
 
 ## Teine optimeerimis etapp:
 Järgmise sammuna lisasime lehel olevate failide compressimise. (Nginx serveri seadistustes sai tööle pandud gzip pakkimine)
-![](http://i.imgur.com/k7p2vg4.png)
+![](http://i.imgur.com/HAdsWuH.png)
