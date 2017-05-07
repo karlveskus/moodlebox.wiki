@@ -9,12 +9,12 @@ Teiseks kasutasime https://www.pingdom.com/ poolt pakutavat teenus, mis võimald
 # Optimeerimine
 Lihtsuse huvides vaatleme ainult desktop vaadet:
 ## Enne optimeerimist
-![](http://imgur.com/NCnvCpr)
+![](http://i.imgur.com/NCnvCpr.png)
 
 ## Esialgne optimeerimine:
 Esimese etapina muutsime angular cli seadeid, nii et, minimiseeritaks ka javascript faile. Tulemus paranes märgatavalt:
-![](http://imgur.com/68oJLPA)
+![](http://i.imgur.com/68oJLPA.png)
 
 ## Teine optimeerimis etapp:
 Järgmise sammuna lisasime lehel olevate failide compressimise. (Nginx serveri seadistustes sai tööle pandud gzip pakkimine)
-![](http://imgur.com/k7p2vg4)
+![](http://i.imgur.com/RnmAdit.png)
