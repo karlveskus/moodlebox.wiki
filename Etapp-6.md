@@ -1,5 +1,5 @@
 # Jõudlustestid
-Kasutasie esmalt http://loadimpact.com/ poolt pakutavat testi. Testisime lehte ühe kuni kahekümne kasutajaga. Sellisel koormusel ei olnud märgata üldse mingit laadimisaja muutust. 
+Kasutasime esmalt http://loadimpact.com/ poolt pakutavat testi. Testisime lehte ühe kuni kahekümne kasutajaga. Sellisel koormusel ei olnud märgata üldse mingit laadimisaja muutust. 
 ![](http://i.imgur.com/DlIeua9.png)
 Proovisime ka 100 kasutajaga, kuid ka siis ei tulnud erilist laadimisaja langust.
 ![](http://i.imgur.com/MzU4BwJ.png)
@@ -18,3 +18,7 @@ Esimese etapina muutsime angular cli seadeid, nii et, minimiseeritaks ka javascr
 ## Teine optimeerimis etapp:
 Järgmise sammuna lisasime lehel olevate failide compressimise. (Nginx serveri seadistustes sai tööle pandud gzip pakkimine)
 ![](http://i.imgur.com/HAdsWuH.png)
+
+# Automaattestid
+Testisime API kasutamise kahte võimalust - tagasiside andmist ning selle eemaldamist.
+Testid asuvad /tests/apiTest.js ning käsk nende käivitamiseks on "node apiTests.js". Testide vastused väljastatakse konsooli.
