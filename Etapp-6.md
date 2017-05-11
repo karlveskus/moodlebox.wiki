@@ -12,6 +12,7 @@ Järgmise sammuna lisasime lehel olevate failide compressimise. (Nginx serveri s
 ![](http://i.imgur.com/HAdsWuH.png)
 
 # Jõudlustestid
+![](http://i.imgur.com/OKYuhiJ.png)
 Kasutasime esmalt http://loadimpact.com/ poolt pakutavat testi. Testisime lehte ühe kuni kahekümne kasutajaga. Sellisel koormusel ei olnud märgata üldse mingit laadimisaja muutust. 
 ![](http://i.imgur.com/DlIeua9.png)
 Proovisime ka 100 kasutajaga, kuid ka siis ei tulnud erilist laadimisaja langust.
